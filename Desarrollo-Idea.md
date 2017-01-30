@@ -28,5 +28,3 @@ Equiparables a las típicas ofertadas por el vendedor de "flyers" de restaurante
 * Base de datos que contiene la información del usuario, los eventos adquiridos, score conseguido durante eventos para obtener recompensas...
 
 
-
-
