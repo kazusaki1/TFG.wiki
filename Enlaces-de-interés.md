@@ -1,12 +1,12 @@
-### Enlaces de interés:   
+# Enlaces de interés:   
     
->**Keras**
+>###**Keras**
 
 Doc: http://marcbs.github.io/multimodal_keras_wrapper
 
 Code: https://github.com/MarcBS/multimodal_keras_wrapper
 
 
->**Layar**
+>###**Layar**
 
 https://www.layar.com/
