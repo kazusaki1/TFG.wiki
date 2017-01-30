@@ -25,4 +25,8 @@ Consiste en una aplicación móvil donde una empresa ofrecerá ofertas o descuen
 Al acercarnos a una zona vinculada a la aplicación, poder acceder a una pequeña oferta de ese local. 
 Equiparables a las típicas ofertadas por el vendedor de "flyers" de restaurantes o discotecas, por ejemplo.
 
+* Base de datos que contiene la información del usuario, los eventos adquiridos, score conseguido durante eventos para obtener recompensas...
+
+
+
 
