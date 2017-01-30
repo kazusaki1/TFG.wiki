@@ -9,7 +9,7 @@ Consiste en una aplicación móvil donde una empresa ofrecerá ofertas o descuen
 
 * **FindOut:** Dentro de un lugar público, tener la posibilidad de "buscar" por todo el terreno del evento, una imagen a cambio de una recompensa exclusiva.
   
-* **xxxStop:** En los propios locales, bares, la posibilidad de conseguir algún tipo de oferta cada x tiempo.
+* **EventStop:** En los propios locales, bares, la posibilidad de conseguir algún tipo de oferta cada x tiempo.
 
 ## Características de los eventos
 
@@ -17,7 +17,7 @@ Consiste en una aplicación móvil donde una empresa ofrecerá ofertas o descuen
 * **Geolocalización:** Limitar la zona donde se da el evento.
 * **Cantidad de ofertas:** Límite de personas que pueden obtener la oferta.
 * **Tiempo inicio/fin:** Duración del evento. 
-* **Tiempo respawn de ofertas:** Usado en el evento **xxxStop** para limitar una oferta cada x horas/días.
+* **Tiempo respawn de ofertas:** Usado en el evento **EventStop** para limitar una oferta cada x horas/días.
 
 ## Otras características
 
