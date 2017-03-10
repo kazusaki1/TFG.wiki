@@ -1,5 +1,3 @@
-# Enlaces de interés:   
-    
 >###**Keras**
 
 Doc: http://marcbs.github.io/multimodal_keras_wrapper
