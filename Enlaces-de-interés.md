@@ -21,3 +21,7 @@ https://github.com/brython-dev/brython/releases
 http://www.phonegapspain.com/
 
 http://www.wikitude.com/developer/documentation/phonegap
+
+>###**Base del proyecto** (Django + Ionic)
+
+http://captaindanko.blogspot.com.es/2015/11/ionic-app-with-restful-backend-part-1.html
