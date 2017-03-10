@@ -4,6 +4,10 @@ Doc: http://marcbs.github.io/multimodal_keras_wrapper
 
 Code: https://github.com/MarcBS/multimodal_keras_wrapper
 
+>###**Lasagne**
+
+https://lasagne.readthedocs.io/en/latest/
+
 
 >###**Layar**
 
