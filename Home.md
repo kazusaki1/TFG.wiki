@@ -2,4 +2,4 @@
 - [Desarrollo Idea](Desarrollo-Idea)
 - [Enlaces de interés](Enlaces-de-interés)
 - [Características](Características)
-- [Objetivo semanal](Objetivo-semanal)
+- [Progreso del proyecto](Progreso-del-proyecto)
