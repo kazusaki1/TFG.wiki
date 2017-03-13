@@ -28,4 +28,6 @@ http://www.wikitude.com/developer/documentation/phonegap
 
 >###**Base del proyecto** (Django + Ionic)
 
+https://ionicframework.com/getting-started/ 
+
 http://captaindanko.blogspot.com.es/2015/11/ionic-app-with-restful-backend-part-1.html
