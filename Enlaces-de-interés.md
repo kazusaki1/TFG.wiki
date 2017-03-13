@@ -31,3 +31,7 @@ http://www.wikitude.com/developer/documentation/phonegap
 https://ionicframework.com/getting-started/ 
 
 http://captaindanko.blogspot.com.es/2015/11/ionic-app-with-restful-backend-part-1.html
+
+>###**Recopilación de imágenes** (Bulk Image Downloader)
+
+http://bulkimagedownloader.com/
