@@ -2,6 +2,14 @@
 
 - **Java SDK 8**
 
+- **Apache ANT 1.10.1**
+
+- **Android Studio 2.3**
+
+- **GIT**
+
+- **Nodejs 6.10.0**
+
 - **Python 3.4 con las siguientes librerías:**
   - **Theano:** Optimización de cálculos para Deep Learning usando CPU/GPU
   - **Lasagne:** Entrenar redes neuronales en Theano
