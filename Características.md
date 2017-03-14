@@ -1,7 +1,8 @@
-- **Windows (probado en 7 y 10)**
+- **Windows 7**
 
-- **Anaconda 3 con las siguientes librerías:**
-  - **Python 3.4:** lenguaje usado
+- **Java SDK 8**
+
+- **Python 3.4 con las siguientes librerías:**
   - **Theano:** Optimización de cálculos para Deep Learning usando CPU/GPU
   - **Lasagne:** Entrenar redes neuronales en Theano
   - **Django:** Framework donde se aplicará la lógica de la App (actuará de servidor)
