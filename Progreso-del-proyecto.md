@@ -11,3 +11,6 @@
 - Buscar técnicas de "Scrapping" y obtener imágenes para el entrenamiento del modelo.
 
 ### **15 Marzo - 21 Marzo:**
+- Pruebas con Lasagne para encontrar los parámetros óptimos
+
+### **22 Marzo - 28 Marzo:**
