@@ -1,6 +1,6 @@
 - **Windows 7**
 
-- **Java SDK 8**
+- **Java JDK 8**
 
 - **Apache ANT 1.10.1**
 
