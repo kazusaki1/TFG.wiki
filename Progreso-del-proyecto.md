@@ -7,10 +7,12 @@
 
 ## **Objetivo semanal:**
 
-### **8 Marzo - 14 Marzo:**
-- Buscar técnicas de "Scrapping" y obtener imágenes para el entrenamiento del modelo.
+
+### **22 Marzo - 28 Marzo:**
+- Mejorar el modelo de Lasagne y ampliar número de clases/fotos
 
 ### **15 Marzo - 21 Marzo:**
 - Pruebas con Lasagne para encontrar los parámetros óptimos
 
-### **22 Marzo - 28 Marzo:**
+### **8 Marzo - 14 Marzo:**
+- Buscar técnicas de "Scrapping" y obtener imágenes para el entrenamiento del modelo.
