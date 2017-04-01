@@ -7,6 +7,8 @@
 
 ## **Objetivo semanal:**
 
+### **29 Marzo - 4 Abril:**
+- Obtener más fotos para el modelo y empezar con el diseño del frontend
 
 ### **22 Marzo - 28 Marzo:**
 - Mejorar el modelo de Lasagne y ampliar número de clases/fotos
