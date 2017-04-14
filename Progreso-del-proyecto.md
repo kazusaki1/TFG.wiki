@@ -7,6 +7,10 @@
 
 ## **Objetivo semanal:**
 
+### **5 Abril - 18 Abril:**
+- App móvil con frontend básica y todo funcional
+- Realizar el reconocimiento de imagen desde el móvil
+
 ### **29 Marzo - 4 Abril:**
 - Obtener más fotos para el modelo y empezar con el diseño del frontend
 
