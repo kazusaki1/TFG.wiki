@@ -7,6 +7,9 @@
 
 ## **Objetivo semanal:**
 
+### **19 Abril - Hoy**
+- Mejorar frontend y cnn
+
 ### **5 Abril - 18 Abril:**
 - App móvil con frontend básica y todo funcional
 - Realizar el reconocimiento de imagen desde el móvil
